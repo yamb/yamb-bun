@@ -30,13 +30,13 @@
     "start": "bun --no-install server.js"
   },
   "dependencies": {
-    "yamb": "1.1.0",
+    "yamb": "1.2.0",
     "yamb-markdown": "0.1.5",
     "yamb-render-html": "0.1.3",
-    "yamb-storage-files": "0.2.0"
+    "yamb-storage-files": "0.3.0"
   },
   "devDependencies": {
-    "oxlint": "1.95.0"
+    "oxlint": "1.97.0"
   },
   "packageManager": "bun@1.4.5"
 }
